@@ -20,7 +20,6 @@ slopject/
 ├── play.py                 play a game in the terminal (run this file)
 ├── web_game.py             the Python side of the website (runs inside the browser)
 ├── build_site.py           makes site/, the website ready to try or share (run this file)
-├── app.py                  the old, server-based website (no longer works with static/)
 ├── static/                 the web page: index.html, style.css, game.js, python_worker.js
 ├── site/                   the finished website, made by build_site.py (upload this)
 ├── generate_data.py        makes training examples for the neural network
