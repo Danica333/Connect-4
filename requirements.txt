@@ -1,0 +1,5 @@
+pytest>=8.0
+
+torch>=2.15
+
+flask>=3.1
