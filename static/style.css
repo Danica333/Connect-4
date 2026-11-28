@@ -1,8 +1,3 @@
-/*
-  style.css: how the game page looks.
-  Colors are named once here (--board, --you, ...) and used below, so you can
-  change a color in one place. The second block swaps them for dark mode.
-*/
 :root {
   --page: #f6f4ef;
   --text: #22252b;
@@ -95,7 +90,6 @@ button {
   font-weight: 600;
 }
 
-/* The board: 7 columns side by side. */
 .board {
   display: grid;
   grid-template-columns: repeat(7, 1fr);
@@ -105,7 +99,6 @@ button {
   border-radius: 14px;
 }
 
-/* Each column is a button, so it can be clicked (or reached with Tab and Enter). */
 .column {
   display: grid;
   grid-template-rows: repeat(6, 1fr);
@@ -127,12 +120,10 @@ button {
   cursor: default;
 }
 
-/* While the computer is thinking, clicks do nothing (see play() in game.js). */
 .board.waiting .column {
   cursor: progress;
 }
 
-/* A hole in the board. aspect-ratio keeps it a circle at any screen size. */
 .cell {
   aspect-ratio: 1;
   border-radius: 50%;
@@ -147,12 +138,10 @@ button {
   background: var(--computer);
 }
 
-/* A ring around the four pieces in a row that won the game. */
 .cell.winning {
   box-shadow: 0 0 0 3px var(--win-ring);
 }
 
-/* The newest piece falls into place. --rows-above is set by game.js. */
 .cell.dropping {
   animation: drop 0.3s ease-in;
 }
