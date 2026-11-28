@@ -1,27 +1,15 @@
-# publish.yml: publishes the website on GitHub Pages every time you push to main.
-#
-# GitHub reads this file and, on each push, starts a fresh computer in the
-# cloud that: downloads your code, runs `python build_site.py`, and publishes
-# the site/ folder at https://danica333.github.io/Connect-4/
-# Watch it run in your repository's Actions tab (it takes a minute or two).
-#
-# This only works when Settings > Pages > Source is set to "GitHub Actions".
-
 name: Publish website
 
 on:
   push:
     branches: [main]
-  # Also adds a "Run workflow" button in the Actions tab, to publish by hand.
   workflow_dispatch:
 
-# What this workflow is allowed to do: read your code and publish to Pages.
 permissions:
   contents: read
   pages: write
   id-token: write
 
-# If you push twice quickly, only the newest version gets published.
 concurrency:
   group: pages
   cancel-in-progress: true

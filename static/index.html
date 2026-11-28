@@ -1,16 +1,9 @@
 <!doctype html>
-<!--
-  index.html: the structure of the game page (what's on it).
-  style.css decides how it looks, game.js makes it work, and python_worker.js
-  runs your Python game code in the browser.
-  To try it or share it, run `python build_site.py` and follow what it prints.
--->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Connect Four</title>
-  <!-- The little picture on the browser tab: a coral circle, drawn right here. -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23e2553a'/></svg>">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -35,10 +28,8 @@
       <span><span class="disc-icon computer"></span> Computer (O)</span>
     </div>
 
-    <!-- aria-live makes screen readers announce changes to this message. -->
     <p id="status" aria-live="polite">Your turn: click a column.</p>
 
-    <!-- game.js fills this in with 7 clickable columns of 6 cells. -->
     <div id="board" class="board"></div>
   </main>
 
